@@ -1,8 +1,8 @@
 {
   "tool": "cxplot hash",
-  "createdAt": "2026-12-04T19:22:14.380Z",
-  "engineVersion": "75.8",
-  "engineSource": "npm canvasxpress 75.8.0",
+  "createdAt": "2026-12-07T03:15:35.613Z",
+  "engineVersion": "75.9",
+  "engineSource": "npm canvasxpress 75.9.0",
   "node": "v24.14.1",
   "platform": "linux/arm64",
   "playwright": "1.59.1",
@@ -13,7 +13,7 @@
       "width": 680,
       "height": 440,
       "settled": true,
-      "waitedMs": 205,
+      "waitedMs": 207,
       "errors": []
     },
     "heatmap-1.json": {
@@ -37,7 +37,7 @@
       "width": 680,
       "height": 440,
       "settled": true,
-      "waitedMs": 3710,
+      "waitedMs": 3758,
       "errors": []
     },
     "volcano-1.json": {
@@ -45,7 +45,7 @@
       "width": 680,
       "height": 440,
       "settled": true,
-      "waitedMs": 205,
+      "waitedMs": 207,
       "errors": []
     }
   },
