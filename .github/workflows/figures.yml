@@ -6,7 +6,7 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/neuhausi/cxplot:76.5
+      image: ghcr.io/neuhausi/cxplot:76.6
       options: --entrypoint ""
     steps:
       - uses: actions/checkout@v4
